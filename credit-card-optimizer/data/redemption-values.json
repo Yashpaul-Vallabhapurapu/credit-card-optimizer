@@ -1,0 +1,69 @@
+{
+  "UR": {
+    "cash_back": 1.0,
+    "chase_travel_portal": 1.5,
+    "transfer_average": 1.9,
+    "transfer_best_case": 2.5,
+    "redemptions": [
+      { "method": "Cash Back / Statement Credit", "cpp": 1.0, "notes": "Worst use — avoid" },
+      { "method": "Chase Travel Portal (Preferred)", "cpp": 1.25, "notes": "Book any flight/hotel at 1.25¢/point" },
+      { "method": "Chase Travel Portal (Reserve)", "cpp": 1.5, "notes": "Book any flight/hotel at 1.5¢/point" },
+      { "method": "Transfer to Hyatt", "cpp": 2.0, "notes": "Best hotel transfer — luxury at great value" },
+      { "method": "Transfer to United", "cpp": 1.8, "notes": "Good for economy; great for Star Alliance biz" },
+      { "method": "Transfer to Singapore Airlines", "cpp": 2.5, "notes": "Best for premium cabin aspirational travel" },
+      { "method": "Transfer to British Airways (short-haul)", "cpp": 3.5, "notes": "AA short hops are a steal at 7,500 Avios" },
+      { "method": "Transfer to Southwest", "cpp": 1.5, "notes": "Consistent value, great for Companion Pass" }
+    ]
+  },
+  "MR": {
+    "cash_back": 0.6,
+    "amex_travel_portal": 1.0,
+    "transfer_average": 2.0,
+    "transfer_best_case": 4.5,
+    "redemptions": [
+      { "method": "Cash Back / Statement Credit", "cpp": 0.6, "notes": "Never do this — terrible value" },
+      { "method": "Amex Travel Portal", "cpp": 1.0, "notes": "Decent for flexibility, no transfer needed" },
+      { "method": "Transfer to Delta", "cpp": 1.5, "notes": "Good when Delta One saver awards available" },
+      { "method": "Transfer to Air France (Promo)", "cpp": 3.0, "notes": "Monthly promos — check Flying Blue regularly" },
+      { "method": "Transfer to British Airways (short-haul)", "cpp": 3.5, "notes": "Short AA flights and Iberia business" },
+      { "method": "Transfer to Singapore Airlines", "cpp": 4.5, "notes": "Singapore Suites — bucket list experience" },
+      { "method": "Transfer to Emirates (First Class)", "cpp": 3.5, "notes": "A380 Shower Spa — iconic premium cabin" },
+      { "method": "Transfer to Hilton (2:1 ratio)", "cpp": 0.8, "notes": "5th night free perk adds value" }
+    ]
+  },
+  "TYP": {
+    "cash_back": 1.0,
+    "citi_travel_portal": 1.0,
+    "transfer_average": 1.8,
+    "transfer_best_case": 4.0,
+    "redemptions": [
+      { "method": "Cash Back / Statement Credit", "cpp": 1.0, "notes": "OK but not optimal" },
+      { "method": "Citi Travel Portal", "cpp": 1.0, "notes": "Same as cash — use for convenience" },
+      { "method": "Transfer to Turkish (United flights)", "cpp": 4.0, "notes": "United domestic 7,500 miles — exceptional deal" },
+      { "method": "Transfer to Avianca (Lufthansa Biz)", "cpp": 3.0, "notes": "Lufthansa biz class without fuel surcharges" },
+      { "method": "Transfer to Virgin Atlantic (ANA)", "cpp": 3.0, "notes": "ANA Business class at competitive rates" },
+      { "method": "Transfer to Singapore Airlines", "cpp": 4.0, "notes": "Premium cabin redemptions" }
+    ]
+  },
+  "miles": {
+    "cash_back": 1.0,
+    "capital_one_travel": 1.0,
+    "transfer_average": 1.8,
+    "transfer_best_case": 3.5,
+    "redemptions": [
+      { "method": "Purchase Eraser / Statement Credit", "cpp": 1.0, "notes": "Simple but not optimal" },
+      { "method": "Capital One Travel Portal", "cpp": 1.0, "notes": "Consistent 1¢ per mile" },
+      { "method": "Transfer to Air Canada Aeroplan", "cpp": 2.5, "notes": "Stopovers + Star Alliance business class" },
+      { "method": "Transfer to Turkish Airlines", "cpp": 3.5, "notes": "Star Alliance deeply discounted rates" },
+      { "method": "Transfer to Avianca LifeMiles", "cpp": 3.0, "notes": "Lufthansa and United without surcharges" }
+    ]
+  },
+  "cash_back": {
+    "cash_back": 1.0,
+    "redemptions": [
+      { "method": "Statement Credit", "cpp": 1.0, "notes": "Always 1¢ — simple and reliable" },
+      { "method": "Direct Deposit / Check", "cpp": 1.0, "notes": "Deposit to your bank account" },
+      { "method": "Gift Cards", "cpp": 1.0, "notes": "Usually 1:1 value, sometimes bonus offers" }
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "UR": {
+    "full_name": "Chase Ultimate Rewards",
+    "issuer": "chase",
+    "airline_partners": [
+      {
+        "name": "World of Hyatt",
+        "type": "hotel",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Park Hyatt Tokyo: ~25k points/night (worth $700+)",
+          "Alila Ventana Big Sur: ~25k points/night",
+          "Category 1-4 hotels: 3,500–12,000 points/night",
+          "All-inclusive resorts in Caribbean: 15k-25k/night"
+        ],
+        "best_use": "Luxury hotels at outsized value — Hyatt Points are the most valuable hotel currency",
+        "cpp_range": "1.5 – 2.5¢"
+      },
+      {
+        "name": "United MileagePlus",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Saver awards to Europe: 30k miles one-way economy",
+          "Business class to Europe: 70k miles one-way",
+          "Star Alliance partners: Japan (ANA), Singapore, etc.",
+          "Domestic awards: 12.5k miles one-way"
+        ],
+        "best_use": "Trans-Pacific and Trans-Atlantic business class via Star Alliance partners",
+        "cpp_range": "1.2 – 2.8¢"
+      },
+      {
+        "name": "Air France/Flying Blue",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Promo awards (monthly) to Europe: 18-30k one-way",
+          "Business class to West Africa: ~60k",
+          "Delta One (via SkyTeam): ~45k economy",
+          "Monthly promo awards — check flyingblue.com"
+        ],
+        "best_use": "Monthly promo awards — sometimes 50% off standard rates",
+        "cpp_range": "1.2 – 2.5¢"
+      },
+      {
+        "name": "British Airways Avios",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Short-haul AA flights under 650 miles: 7,500 Avios",
+          "Iberia Business Class to Spain: 34k Avios one-way",
+          "Alaska Airlines short hops via Alaska partner",
+          "Japan Airlines to Japan: 67.5k business class"
+        ],
+        "best_use": "Short-haul AA flights and Iberia Business Class to Europe",
+        "cpp_range": "1.3 – 3.5¢"
+      },
+      {
+        "name": "Singapore KrisFlyer",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Singapore Suites (First Class) to Asia: 109k one-way",
+          "Business class to Japan: 89k one-way",
+          "Singapore Business Class (among the best in the world)",
+          "Air New Zealand/Virgin Australia partner awards"
+        ],
+        "best_use": "Singapore Airlines premium cabins — some of the best seats in the sky",
+        "cpp_range": "1.5 – 4.5¢"
+      },
+      {
+        "name": "Southwest Rapid Rewards",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Companion Pass: fly free all year with a companion",
+          "No blackout dates — use on any available seat",
+          "Points = dollar value (1.5¢/point consistently)",
+          "Good for domestic and Caribbean routes"
+        ],
+        "best_use": "Companion Pass strategy — earn 135k points and bring someone free all year",
+        "cpp_range": "1.5¢ consistent"
+      },
+      {
+        "name": "IHG One Rewards",
+        "type": "hotel",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "4th night free on award stays",
+          "InterContinental properties: 70k-100k/night",
+          "Holiday Inn / Kimpton value stays",
+          "Pointbreaks: select hotels 10k-15k/night"
+        ],
+        "best_use": "4th night free perk when booking 4+ night stays",
+        "cpp_range": "0.5 – 1.2¢"
+      },
+      {
+        "name": "Marriott Bonvoy",
+        "type": "hotel",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Category 1-3 hotels: 7,500-17,500/night",
+          "Peak pricing adds ~33% — book off-peak",
+          "5th night free on award stays",
+          "Convert 60k Marriott → 25k airline miles (many airlines)"
+        ],
+        "best_use": "Convert to airline miles (60:25 ratio) for additional flexibility",
+        "cpp_range": "0.7 – 1.5¢"
+      }
+    ]
+  },
+  "MR": {
+    "full_name": "Amex Membership Rewards",
+    "issuer": "amex",
+    "airline_partners": [
+      {
+        "name": "Delta SkyMiles",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Delta One business class: 50k-120k one-way",
+          "Flash sales — Delta posts discounted awards",
+          "SkyTeam partner awards via Air France/KLM",
+          "Domestic economy: 12k-25k miles"
+        ],
+        "best_use": "Delta One business class to Europe or Asia when saver awards are available",
+        "cpp_range": "1.0 – 2.0¢"
+      },
+      {
+        "name": "Air France/Flying Blue",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Monthly promo awards — up to 50% off",
+          "Business class to Europe: 50-75k promo",
+          "La Première (First Class) via promo: rare but available"
+        ],
+        "best_use": "Monthly promo awards to Europe in business class",
+        "cpp_range": "1.5 – 3.0¢"
+      },
+      {
+        "name": "British Airways Avios",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Short AA/Alaska flights: 7,500 Avios",
+          "Iberia Business to Madrid: 34k one-way",
+          "Japan Airlines business to Tokyo: 67.5k"
+        ],
+        "best_use": "Short-haul domestic via AA or long-haul via Japan Airlines",
+        "cpp_range": "1.5 – 3.5¢"
+      },
+      {
+        "name": "Singapore KrisFlyer",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Singapore Business Class to Asia: 89k",
+          "Singapore Suites (First): among the best cabins ever built",
+          "Star Alliance partners at good rates"
+        ],
+        "best_use": "Singapore First/Business — aspirational but top-tier experience",
+        "cpp_range": "2.0 – 4.5¢"
+      },
+      {
+        "name": "Emirates Skywards",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Emirates First Class A380 Shower Spa: 85k one-way to Europe",
+          "Business class to Dubai/Middle East: 72k",
+          "Economy to Asia: 55k"
+        ],
+        "best_use": "Emirates First Class on A380 — bucket-list cabin",
+        "cpp_range": "1.5 – 3.5¢"
+      },
+      {
+        "name": "Hilton Honors",
+        "type": "hotel",
+        "ratio": "1:2",
+        "sweet_spots": [
+          "Category 1-3 properties: 5k-10k/night",
+          "5th night free on award stays",
+          "Waldorf Astoria aspirational: 80k-120k/night",
+          "Points & Money bookings for flexibility"
+        ],
+        "best_use": "5th night free on award stays at mid-tier hotels",
+        "cpp_range": "0.4 – 0.8¢"
+      },
+      {
+        "name": "Marriott Bonvoy",
+        "type": "hotel",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Category 1-3 hotels: affordable entry",
+          "Convert to airline miles for flexibility",
+          "5th night free on award stays"
+        ],
+        "best_use": "Converting to airline miles at 60k:25k ratio",
+        "cpp_range": "0.7 – 1.5¢"
+      }
+    ]
+  },
+  "TYP": {
+    "full_name": "Citi ThankYou Points",
+    "issuer": "citi",
+    "airline_partners": [
+      {
+        "name": "Turkish Airlines Miles&Smiles",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "United domestic: 7,500 miles one-way",
+          "Business class to Europe on Turkish: 45k",
+          "Star Alliance business class round-trip: 75k",
+          "Hawaii roundtrip economy: 22.5k"
+        ],
+        "best_use": "Star Alliance awards at heavily discounted rates — United domestic is a steal",
+        "cpp_range": "1.5 – 4.0¢"
+      },
+      {
+        "name": "Singapore KrisFlyer",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Business class to Asia: 89k",
+          "Singapore Suites: 109k one-way"
+        ],
+        "best_use": "Singapore premium cabins when available",
+        "cpp_range": "2.0 – 4.5¢"
+      },
+      {
+        "name": "Avianca LifeMiles",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "United flights (no fuel surcharges): 12.5k domestic",
+          "Business class to Europe via Star Alliance: 63k",
+          "Lufthansa Business class: 63k one-way",
+          "No fuel surcharges on Star Alliance"
+        ],
+        "best_use": "Lufthansa Business Class and Star Alliance without fuel surcharges",
+        "cpp_range": "1.5 – 3.5¢"
+      },
+      {
+        "name": "Virgin Atlantic Flying Club",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Delta One business to Europe: 50k one-way",
+          "ANA Business class to Japan: 90k round-trip",
+          "No fuel surcharges on Delta awards",
+          "Seasonal promotions"
+        ],
+        "best_use": "ANA and Delta One business class at lower rates than booking direct",
+        "cpp_range": "1.5 – 3.0¢"
+      }
+    ]
+  },
+  "miles": {
+    "full_name": "Capital One Miles",
+    "issuer": "capital_one",
+    "airline_partners": [
+      {
+        "name": "Air Canada Aeroplan",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Stopovers allowed for free",
+          "Business class to Europe: 60k one-way",
+          "Star Alliance partners at reasonable rates",
+          "No fuel surcharges on many partners"
+        ],
+        "best_use": "Stopovers and Star Alliance business class — great round-the-world potential",
+        "cpp_range": "1.5 – 3.0¢"
+      },
+      {
+        "name": "Turkish Airlines Miles&Smiles",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "United domestic: 7,500 miles",
+          "Star Alliance business class at deep discounts"
+        ],
+        "best_use": "United domestic and Star Alliance bargains",
+        "cpp_range": "1.5 – 4.0¢"
+      },
+      {
+        "name": "Avianca LifeMiles",
+        "type": "airline",
+        "ratio": "1:1",
+        "sweet_spots": [
+          "Lufthansa Business Class: 63k one-way",
+          "No fuel surcharges on partner awards"
+        ],
+        "best_use": "Lufthansa and United awards without fees",
+        "cpp_range": "1.5 – 3.0¢"
+      }
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+[
+  {
+    "id": "chase-sapphire-reserve",
+    "name": "Chase Sapphire Reserve",
+    "issuer": "chase",
+    "annual_fee": 550,
+    "points_currency": "UR",
+    "rewards_rates": {
+      "dining": 3,
+      "travel": 10,
+      "groceries": 1,
+      "gas": 1,
+      "streaming": 1,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 60000, "spend_requirement": 4000, "months": 3 },
+    "transfer_partners": ["United", "Southwest", "British Airways", "Air France/KLM", "Singapore Airlines", "Hyatt", "IHG", "Marriott"],
+    "benefits": [
+      { "name": "Annual Travel Credit", "annual_value": 300, "frequency": "annual" },
+      { "name": "Global Entry / TSA PreCheck Credit", "annual_value": 100, "frequency": "annual" },
+      { "name": "Priority Pass Lounge Access", "annual_value": 429, "frequency": "annual" },
+      { "name": "DoorDash DashPass", "annual_value": 96, "frequency": "annual" },
+      { "name": "Lyft Pink Membership", "annual_value": 199, "frequency": "annual" }
+    ],
+    "credit_score_required": "excellent",
+    "point_value_cpp": 1.5,
+    "category_icon": "💎",
+    "highlight": "Best for frequent travelers — 3x dining, 10x travel, $300 travel credit"
+  },
+  {
+    "id": "chase-sapphire-preferred",
+    "name": "Chase Sapphire Preferred",
+    "issuer": "chase",
+    "annual_fee": 95,
+    "points_currency": "UR",
+    "rewards_rates": {
+      "dining": 3,
+      "travel": 5,
+      "groceries": 3,
+      "gas": 1,
+      "streaming": 2,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 60000, "spend_requirement": 4000, "months": 3 },
+    "transfer_partners": ["United", "Southwest", "British Airways", "Air France/KLM", "Singapore Airlines", "Hyatt", "IHG", "Marriott"],
+    "benefits": [
+      { "name": "Annual Hotel Credit (Chase Travel)", "annual_value": 50, "frequency": "annual" },
+      { "name": "DoorDash DashPass", "annual_value": 96, "frequency": "annual" }
+    ],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.25,
+    "category_icon": "✈️",
+    "highlight": "Best starter travel card — great value at $95/year, 3x dining & groceries"
+  },
+  {
+    "id": "chase-freedom-unlimited",
+    "name": "Chase Freedom Unlimited",
+    "issuer": "chase",
+    "annual_fee": 0,
+    "points_currency": "UR",
+    "rewards_rates": {
+      "dining": 3,
+      "travel": 5,
+      "groceries": 1.5,
+      "gas": 1.5,
+      "streaming": 1.5,
+      "other": 1.5
+    },
+    "welcome_bonus": { "points": 20000, "spend_requirement": 500, "months": 3 },
+    "transfer_partners": [],
+    "benefits": [],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.0,
+    "category_icon": "🆓",
+    "highlight": "No annual fee, 1.5% on everything — great companion to Sapphire cards"
+  },
+  {
+    "id": "chase-freedom-flex",
+    "name": "Chase Freedom Flex",
+    "issuer": "chase",
+    "annual_fee": 0,
+    "points_currency": "UR",
+    "rewards_rates": {
+      "dining": 3,
+      "travel": 5,
+      "groceries": 1,
+      "gas": 1,
+      "streaming": 1,
+      "other": 1,
+      "rotating_quarterly": 5
+    },
+    "welcome_bonus": { "points": 20000, "spend_requirement": 500, "months": 3 },
+    "transfer_partners": [],
+    "benefits": [
+      { "name": "Cell Phone Protection", "annual_value": 120, "frequency": "annual" }
+    ],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.0,
+    "category_icon": "🔄",
+    "highlight": "5% on rotating categories (Amazon, groceries, gas, etc.) — no annual fee"
+  },
+  {
+    "id": "chase-ink-business-preferred",
+    "name": "Chase Ink Business Preferred",
+    "issuer": "chase",
+    "annual_fee": 95,
+    "points_currency": "UR",
+    "rewards_rates": {
+      "dining": 1,
+      "travel": 3,
+      "groceries": 1,
+      "gas": 1,
+      "streaming": 3,
+      "other": 1,
+      "shipping": 3,
+      "advertising": 3
+    },
+    "welcome_bonus": { "points": 100000, "spend_requirement": 8000, "months": 3 },
+    "transfer_partners": ["United", "Southwest", "British Airways", "Air France/KLM", "Singapore Airlines", "Hyatt", "IHG", "Marriott"],
+    "benefits": [
+      { "name": "Cell Phone Protection", "annual_value": 120, "frequency": "annual" }
+    ],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.25,
+    "category_icon": "💼",
+    "highlight": "Best business card — 100k welcome bonus, 3x on travel & shipping"
+  },
+  {
+    "id": "amex-platinum",
+    "name": "Amex Platinum",
+    "issuer": "amex",
+    "annual_fee": 695,
+    "points_currency": "MR",
+    "rewards_rates": {
+      "dining": 1,
+      "travel": 5,
+      "groceries": 1,
+      "gas": 1,
+      "streaming": 1,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 80000, "spend_requirement": 8000, "months": 6 },
+    "transfer_partners": ["Delta", "Air Canada", "British Airways", "Air France/KLM", "Singapore Airlines", "Emirates", "Hilton", "Marriott"],
+    "benefits": [
+      { "name": "Airline Fee Credit", "annual_value": 200, "frequency": "annual" },
+      { "name": "Uber Cash", "annual_value": 200, "frequency": "annual" },
+      { "name": "Saks Fifth Avenue Credit", "annual_value": 100, "frequency": "annual" },
+      { "name": "Hotel Collection Credit", "annual_value": 200, "frequency": "annual" },
+      { "name": "Clear Plus Membership", "annual_value": 189, "frequency": "annual" },
+      { "name": "Global Entry / TSA PreCheck Credit", "annual_value": 100, "frequency": "annual" },
+      { "name": "Centurion Lounge Access", "annual_value": 600, "frequency": "annual" },
+      { "name": "Priority Pass Lounge Access", "annual_value": 429, "frequency": "annual" },
+      { "name": "Equinox Credit", "annual_value": 300, "frequency": "annual" },
+      { "name": "Digital Entertainment Credit", "annual_value": 240, "frequency": "annual" }
+    ],
+    "credit_score_required": "excellent",
+    "point_value_cpp": 2.0,
+    "category_icon": "👑",
+    "highlight": "Premium lounge access & luxury perks — best for frequent flyers who use all credits"
+  },
+  {
+    "id": "amex-gold",
+    "name": "Amex Gold",
+    "issuer": "amex",
+    "annual_fee": 325,
+    "points_currency": "MR",
+    "rewards_rates": {
+      "dining": 4,
+      "travel": 3,
+      "groceries": 4,
+      "gas": 1,
+      "streaming": 1,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 60000, "spend_requirement": 6000, "months": 6 },
+    "transfer_partners": ["Delta", "Air Canada", "British Airways", "Air France/KLM", "Singapore Airlines", "Emirates", "Hilton", "Marriott"],
+    "benefits": [
+      { "name": "Dining Credit (Grubhub/Seamless/etc)", "annual_value": 120, "frequency": "annual" },
+      { "name": "Uber Cash", "annual_value": 120, "frequency": "annual" },
+      { "name": "Dunkin Credit", "annual_value": 84, "frequency": "annual" }
+    ],
+    "credit_score_required": "good",
+    "point_value_cpp": 2.0,
+    "category_icon": "🍽️",
+    "highlight": "Best for foodies — 4x on dining & U.S. groceries, solid travel earning"
+  },
+  {
+    "id": "amex-blue-cash-preferred",
+    "name": "Amex Blue Cash Preferred",
+    "issuer": "amex",
+    "annual_fee": 95,
+    "points_currency": "cash_back",
+    "rewards_rates": {
+      "dining": 1,
+      "travel": 1,
+      "groceries": 6,
+      "gas": 3,
+      "streaming": 6,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 250, "spend_requirement": 3000, "months": 6 },
+    "transfer_partners": [],
+    "benefits": [],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.0,
+    "category_icon": "🛒",
+    "highlight": "Best cash back for families — 6% at U.S. supermarkets & streaming"
+  },
+  {
+    "id": "amex-blue-cash-everyday",
+    "name": "Amex Blue Cash Everyday",
+    "issuer": "amex",
+    "annual_fee": 0,
+    "points_currency": "cash_back",
+    "rewards_rates": {
+      "dining": 1,
+      "travel": 1,
+      "groceries": 3,
+      "gas": 2,
+      "streaming": 3,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 200, "spend_requirement": 2000, "months": 6 },
+    "transfer_partners": [],
+    "benefits": [],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.0,
+    "category_icon": "🏪",
+    "highlight": "No annual fee cash back — 3% on groceries & streaming"
+  },
+  {
+    "id": "citi-double-cash",
+    "name": "Citi Double Cash",
+    "issuer": "citi",
+    "annual_fee": 0,
+    "points_currency": "cash_back",
+    "rewards_rates": {
+      "dining": 2,
+      "travel": 2,
+      "groceries": 2,
+      "gas": 2,
+      "streaming": 2,
+      "other": 2
+    },
+    "welcome_bonus": { "points": 200, "spend_requirement": 1500, "months": 6 },
+    "transfer_partners": [],
+    "benefits": [],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.0,
+    "category_icon": "💵",
+    "highlight": "Simple 2% on everything — best flat-rate cash back with no annual fee"
+  },
+  {
+    "id": "citi-strata-premier",
+    "name": "Citi Strata Premier",
+    "issuer": "citi",
+    "annual_fee": 95,
+    "points_currency": "TYP",
+    "rewards_rates": {
+      "dining": 3,
+      "travel": 3,
+      "groceries": 3,
+      "gas": 3,
+      "streaming": 1,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 70000, "spend_requirement": 4000, "months": 3 },
+    "transfer_partners": ["Turkish Airlines", "Singapore Airlines", "Avianca", "Virgin Atlantic", "Wyndham", "Choice Hotels"],
+    "benefits": [
+      { "name": "Annual Hotel Savings Benefit", "annual_value": 100, "frequency": "annual" }
+    ],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.6,
+    "category_icon": "🌟",
+    "highlight": "Best value at $95 — 3x on dining, travel, groceries AND gas"
+  },
+  {
+    "id": "capital-one-venture-x",
+    "name": "Capital One Venture X",
+    "issuer": "capital_one",
+    "annual_fee": 395,
+    "points_currency": "miles",
+    "rewards_rates": {
+      "dining": 2,
+      "travel": 10,
+      "groceries": 2,
+      "gas": 2,
+      "streaming": 2,
+      "other": 2
+    },
+    "welcome_bonus": { "points": 75000, "spend_requirement": 4000, "months": 3 },
+    "transfer_partners": ["Air Canada", "Turkish Airlines", "Singapore Airlines", "Avianca", "British Airways", "Wyndham", "Choice Hotels"],
+    "benefits": [
+      { "name": "Annual Travel Credit (Capital One Travel)", "annual_value": 300, "frequency": "annual" },
+      { "name": "Anniversary Bonus Miles", "annual_value": 100, "frequency": "annual" },
+      { "name": "Priority Pass Lounge Access", "annual_value": 429, "frequency": "annual" },
+      { "name": "Capital One Lounge Access", "annual_value": 150, "frequency": "annual" },
+      { "name": "Global Entry / TSA PreCheck Credit", "annual_value": 100, "frequency": "annual" }
+    ],
+    "credit_score_required": "excellent",
+    "point_value_cpp": 1.85,
+    "category_icon": "🚀",
+    "highlight": "Best premium card value — effectively $95 net cost after credits, 2x on everything"
+  },
+  {
+    "id": "capital-one-venture",
+    "name": "Capital One Venture",
+    "issuer": "capital_one",
+    "annual_fee": 95,
+    "points_currency": "miles",
+    "rewards_rates": {
+      "dining": 2,
+      "travel": 5,
+      "groceries": 2,
+      "gas": 2,
+      "streaming": 2,
+      "other": 2
+    },
+    "welcome_bonus": { "points": 75000, "spend_requirement": 4000, "months": 3 },
+    "transfer_partners": ["Air Canada", "Turkish Airlines", "Singapore Airlines", "Avianca", "British Airways", "Wyndham", "Choice Hotels"],
+    "benefits": [
+      { "name": "Global Entry / TSA PreCheck Credit", "annual_value": 100, "frequency": "annual" }
+    ],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.7,
+    "category_icon": "🗺️",
+    "highlight": "2x miles on everything — simple and flexible travel card"
+  },
+  {
+    "id": "capital-one-savor-one",
+    "name": "Capital One SavorOne",
+    "issuer": "capital_one",
+    "annual_fee": 0,
+    "points_currency": "cash_back",
+    "rewards_rates": {
+      "dining": 3,
+      "travel": 5,
+      "groceries": 3,
+      "gas": 1,
+      "streaming": 3,
+      "other": 1
+    },
+    "welcome_bonus": { "points": 200, "spend_requirement": 500, "months": 3 },
+    "transfer_partners": [],
+    "benefits": [],
+    "credit_score_required": "good",
+    "point_value_cpp": 1.0,
+    "category_icon": "🍕",
+    "highlight": "No annual fee, 3% on dining, groceries & entertainment"
+  },
+  {
+    "id": "discover-it-cash-back",
+    "name": "Discover it Cash Back",
+    "issuer": "discover",
+    "annual_fee": 0,
+    "points_currency": "cash_back",
+    "rewards_rates": {
+      "dining": 1,
+      "travel": 1,
+      "groceries": 1,
+      "gas": 1,
+      "streaming": 1,
+      "other": 1,
+      "rotating_quarterly": 5
+    },
+    "welcome_bonus": { "points": 0, "spend_requirement": 0, "months": 12 },
+    "transfer_partners": [],
+    "benefits": [
+      { "name": "Cashback Match (first year)", "annual_value": 300, "frequency": "annual" }
+    ],
+    "credit_score_required": "fair",
+    "point_value_cpp": 1.0,
+    "category_icon": "🔍",
+    "highlight": "Cashback matched in year 1 — best for building credit or first-year value"
+  }
+]
